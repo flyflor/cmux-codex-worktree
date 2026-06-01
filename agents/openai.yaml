@@ -1,0 +1,4 @@
+interface:
+  display_name: "cmux Codex Worktree"
+  short_description: "Launch visible child Codex worktree panes"
+  default_prompt: "Use $cmux-codex-worktree to split work into git worktrees and launch visible child Codex TUI panes in cmux."
